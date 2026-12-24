@@ -1,0 +1,9 @@
+ultralytics
+openai
+pillow
+numpy
+scipy
+fastapi
+uvicorn
+python-multipart
+pytest
